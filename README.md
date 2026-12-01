@@ -1,9 +1,24 @@
-# Advent of Code Challenges
+# advent_of_code
 
-This repo serves to train Rust with the [Advent of Code challenges](https://adventofcode.com/2021) that take place on December of each year.
+[![Package Version](https://img.shields.io/hexpm/v/advent_of_code)](https://hex.pm/packages/advent_of_code)
+[![Hex Docs](https://img.shields.io/badge/hex-docs-ffaff3)](https://advent-of-code.hexdocs.pm/)
 
-I'm creating each branch for each year so you can navigate for each year that I participated.
-The main branch serves only as a template.
+```sh
+gleam add advent_of_code@1
+```
+```gleam
+import advent_of_code
 
-Each challenge will have it's own file and unit tests to validate the challenge, also,
-every challenge has an input file with data, that I'm storing on `input/` folder.
+pub fn main() -> Nil {
+  // TODO: An example of the project in use
+}
+```
+
+Further documentation can be found at <https://advent-of-code.hexdocs.pm/>.
+
+## Development
+
+```sh
+gleam run   # Run the project
+gleam test  # Run the tests
+```
